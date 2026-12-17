@@ -1,0 +1,60 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# ============================================================
+# MT5 AI/ML Trading Bot - Enterprise Edition
+# requirements-docker.txt -- Linux Docker-safe dependencies
+# ============================================================
+
+# -- Core ML / RL --------------------------------------------
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==3.1.2
+
+# -- Technical Analysis --------------------------------------
+TA-Lib==0.8.4
+
+# -- Data Acquisition ----------------------------------------
+requests==2.34.2
+aiohttp==3.14.5
+httpx==0.29.0
+
+# -- MetaTrader 5 (Cloud Fallback) ---------------------------
+
+# -- Database ------------------------------------------------
+psycopg2-binary==2.9.13
+sqlalchemy==2.1.10
+alembic==1.20.1
+redis==8.2.0
+
+# -- Monitoring & Logging ------------------------------------
+prometheus-client==0.26.0
+structlog==26.1.0
+rich==15.0.0
+tqdm==4.70.2
+
+# -- Dashboard / API -----------------------------------------
+jinja2==3.1.6
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+
+# -- Configuration -------------------------------------------
+python-dotenv==1.2.4
+pydantic==2.14.4
+pydantic-settings==2.16.4
+tomli==2.5.0
+
+# -- Utilities -----------------------------------------------
+python-socketio==5.20.0
+python-dateutil==4.0.0
+nest-asyncio==1.6.0
+pytz==2026.6
+click==8.5.1
+tabulate==0.10.0
+joblib==1.6.0
+python-telegram-bot==22.8
+psutil==7.2.2
+optuna==5.1.0
